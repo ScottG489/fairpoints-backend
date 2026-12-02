@@ -1,4 +1,4 @@
-FROM eclipse-temurin:17@sha256:78036a6fbab65d4ec169ffc1f410f377be309e548e8fbda9152823fdac73955e
+FROM eclipse-temurin:25@sha256:eb239215d8ac266fa3bee3a79b24274dcfb53ce7e762d24d2147685435b1aaec
 
 RUN mkdir /opt/app
 COPY build/install/service/ /opt/app
